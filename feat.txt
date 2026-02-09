@@ -1,0 +1,15 @@
+The client wants a software system to manage company assets and track which assest is currently assigned to which employee.
+Name:Assest track
+Scope:The system will allow authorized users to add, update, and maintain records of all company-owned assets. It will include functionality to assign and unassign assets to employees and clearly show which asset is currently with which employee.
+Benefits:Time management
+Assumptions:assest and Employees have unique IDs
+Admin managed system
+Features
+assest management
+employee management
+Assest assignment
+Reprts
+
+Questions:
+Do you want automated reminders for assest returns?
+What assest categories are required?
